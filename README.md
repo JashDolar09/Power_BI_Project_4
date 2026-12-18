@@ -19,7 +19,7 @@ An end-to-end **Microsoft Power BI HR & Workforce Analytics Solution** built on 
 
 A walkthrough video covering the 11-table Star Schema data model, Power Query transformations, DAX calculations, interactive slicers, and 5-page report navigation will be added below.
 
-**Video Walkthrough:** Link to be added after Google Drive upload.
+**Video Walkthrough:** https://drive.google.com/file/d/1I30zD-l19ujgdMJpPIVtW7BMzrCjMDiy/view?usp=sharing.
 
 ---
 
